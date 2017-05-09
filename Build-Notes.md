@@ -16,3 +16,6 @@ Build:
 Notes:
 * I used cmake/3.7.2 --I had to manually set the compiler, CMake does not pick up the module
   * Created a ticket to report the issue to Ali
+* I have to add a path to the pxfs header files and the library 
+explicity in the CMakeList.txt
+* I have to set -DHPX_DIR
